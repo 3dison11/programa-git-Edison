@@ -1,0 +1,177 @@
+<!DOCTYPE html><html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rotecnax10</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    header {
+      background: #0cb314;
+      color: white;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    header img {
+      height: 50px;
+    }
+    nav {
+      position: relative;
+    }
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+    }
+    nav ul li {
+      position: relative;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 15px;
+      display: block;
+    }
+    nav ul li:hover > ul {
+      display: block;
+    }
+    nav ul ul {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background: #2c3e50;
+      padding: 0;
+      min-width: 180px;
+      z-index: 1000;
+    }
+    nav ul ul li a {
+      padding: 10px;
+      color: #fff;
+    }
+    nav ul ul li a:hover {
+      background: #34495e;
+    }/* Estilos menú hamburguesa */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+.menu-toggle span {
+  background: white;
+  height: 3px;
+  margin: 4px 0;
+  width: 25px;
+}
+
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    display: none;
+    background:#0cb314;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
+  }
+  nav ul li {
+    width: 100%;
+  }
+  nav ul ul {
+    position: static;
+  }
+  .menu-toggle {
+    display: flex;
+  }
+  nav.active ul {
+    display: flex;
+  }
+}
+
+footer {
+  background: #5fa4dd;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 150px;
+}
+.autor{
+text-decoration: none;
+color: black;
+margin: 0.25em;
+}
+.politicas{
+text-decoration: none;
+color: black;
+margin: 5em;
+}
+footer img {
+  height: 40px;
+  margin-top: 10px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <img src="IMG/login1.jpeg" alt="Logo Rotecnax10">
+    <div class="menu-toggle" id="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <nav id="navbar">
+      <ul>
+        <li><a href="#">INFORMACIÓN</a>
+          <ul>
+            <li><a href="#">Consumo</a></li>
+            <li><a href="#">Notificaciones</a></li>
+            <li><a href="#">inventario</a></li>
+            <li><a href="#">Solicitudes</a></li>
+            <li><a href="#">Tipo concentrado</a></li>
+            <li><a href="#">General</a></li>
+          </ul>
+        </li>
+        <li><a href="#">CONFIGURACIÓN</a>
+          <ul>
+            <li><a href="#">Bloquear dispenzadores</a></li>
+            <li><a href="#">tiempo de alimentación</a></li>
+            <li><a href="#">Regular consumo</a></li>
+          </ul>
+        </li>
+        <li><a href="#">MI CUENTA</a>
+          <ul>
+            <li><a href="#">Registrarme</a></li>
+            <li><a href="#">Iniciar sesión</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>  
+  <main style="padding: 20px;">
+    <h1>Bienvenido a Rotecnax10</h1>
+    <p>Rotecnax10 es una aplicación desarrollada para automatizar los sistemas de alimentación en granjas porcinas, ofreciendo al cliente unos servicios completos y eficientes. Es una aplicación con estándares de calidad que le brindará al cliente seguridad y confianza en sus procesos reproductivos</p>
+  </main>  
+
+  <footer>
+    <img src="IMG/login1.jpeg" alt="Logo Rotecnax10">
+    &COPY;<a href="#"class="autor">Edison Marin, 2025</a><br&nbsp;>
+    <a href="#"class="politicas">politicas de privacidad</a>
+  </footer>  
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const navbar = document.getElementById('navbar');
+
+    menuToggle.addEventListener('click', () => {
+      navbar.classList.toggle('active');
+    });
+  </script>
+  </body>
+</html>
